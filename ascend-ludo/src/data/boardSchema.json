@@ -1,0 +1,18 @@
+[
+  { "id": 1, "type": "start", "position": { "x": 0, "y": 0 }, "event": null },
+  { "id": 2, "type": "normal", "position": { "x": 1, "y": 0 }, "event": "reflex" },
+  { "id": 3, "type": "safe", "position": { "x": 2, "y": 0 }, "event": null },
+  { "id": 4, "type": "challenge", "position": { "x": 3, "y": 0 }, "event": "puzzle" },
+  { "id": 5, "type": "ladder", "position": { "x": 3, "y": 1 }, "event": "ladder:3" },
+  { "id": 6, "type": "normal", "position": { "x": 2, "y": 1 }, "event": null },
+  { "id": 7, "type": "snake", "position": { "x": 1, "y": 1 }, "event": "snake:2" },
+  { "id": 8, "type": "bonus", "position": { "x": 0, "y": 1 }, "event": "bonus" },
+  { "id": 9, "type": "safe", "position": { "x": 0, "y": 2 }, "event": null },
+  { "id": 10, "type": "penalty", "position": { "x": 1, "y": 2 }, "event": "penalty" },
+  { "id": 11, "type": "challenge", "position": { "x": 2, "y": 2 }, "event": "reflex" },
+  { "id": 12, "type": "normal", "position": { "x": 3, "y": 2 }, "event": null },
+  { "id": 13, "type": "snake", "position": { "x": 3, "y": 3 }, "event": "snake:3" },
+  { "id": 14, "type": "ladder", "position": { "x": 2, "y": 3 }, "event": "ladder:2" },
+  { "id": 15, "type": "bonus", "position": { "x": 1, "y": 3 }, "event": "bonus" },
+  { "id": 16, "type": "safe", "position": { "x": 0, "y": 3 }, "event": null }
+]
